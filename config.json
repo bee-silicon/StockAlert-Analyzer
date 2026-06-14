@@ -1,0 +1,14 @@
+{
+  "api": {
+    "api_key": "sk-your-api-key-here",
+    "api_base": "https://api.deepseek.com/v1/chat/completions",
+    "model": "deepseek-chat",
+    "temperature": 0.3,
+    "enable_internet_search": true
+  },
+  "monitor": {
+    "fetch_timeout": 5,
+    "value_tolerance": 0.001,
+    "default_interval": 1
+  }
+}
